@@ -10,4 +10,4 @@
 - ~~**Fix** - Slow calculating of prices on product pages~~
 - **Fix** - Cart meta data for proposals
 - **Fix** - proposal emails with custom template
-- **Feature** - add waybill no. input on order page
+- ~~**Feature** - add waybill no. input on order page~~
