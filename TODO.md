@@ -9,3 +9,4 @@
 
 - **Fix** - Slow calculating of prices on product pages
 - **Fix** - Cart meta data for proposals
+- **Fix** - proposal emails with custom template
