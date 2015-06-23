@@ -1,7 +1,7 @@
 # CHANGELOG
 
 **23 June 2015**
-- **Fix** - Woocommerce adding tax onto minimum order amount for freeshipping
+- **Fix** - Woocommerce adding tax onto minimum order amount for free shipping
 
 **20 June 2015**
 - **Fix** - Slow calculating of prices on product pages
