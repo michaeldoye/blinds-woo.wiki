@@ -8,6 +8,8 @@
 ***
 
 - ~~**Fix** - Slow calculating of prices on product pages~~
+- ~~**Feature** - add waybill no. input on order page~~
 - **Update** - Cart meta data for proposals
 - **Fix** - proposal emails with custom template
-- ~~**Feature** - add waybill no. input on order page~~
+- **Feature** - Install SSL CERT
+
