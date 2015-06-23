@@ -4,8 +4,8 @@
 - **Fix** - Woocommerce adding tax onto minimum order amount for free shipping
 
 **20 June 2015**
-- **Fix** - Slow calculating of prices on product pages
-- **Feature** - Add waybill number to order admin and send in shipped email
+- **Fix** - Slow calculating of prices on product pages (Uncommitted)
+- **Feature** - Add waybill number to order admin and send in shipped email (Uncommitted)
 
 
 ***
