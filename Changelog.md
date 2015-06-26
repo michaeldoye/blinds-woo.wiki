@@ -1,5 +1,12 @@
 # CHANGELOG
 
+**26 June 2015**
+- **Fix** - Fixed incorrect max-width on first input (product pages (model.price.js:69) added check to see if price exists - if not, incorrect dimensions)
+
+
+***
+
+
 **23 June 2015**
 - **Fix** - Woocommerce adding tax onto minimum order amount for free shipping
 - **Update** - Committed Changes from the 20th June
