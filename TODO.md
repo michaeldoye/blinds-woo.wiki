@@ -12,5 +12,5 @@
 - **Update** - Cart meta data for proposals
 - **Fix** - proposal emails with custom template
 - **Feature** - Install SSL CERT
-- **Feature** - Catch all email (bcc all mail from site)
+- ~~**Feature** - Catch all email (bcc all mail from site)~~
 - **Feature** - Multi-vendor implimentation
