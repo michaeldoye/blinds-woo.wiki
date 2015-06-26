@@ -3,6 +3,7 @@
 **26 June 2015**
 - **Fix** - Fixed incorrect max-width on initial user input (product pages (model.price.js:69) added check to see if price exists - if not, incorrect dimensions)
 - **Feature** - Added ability to print orders/invoices from order overview and order details pages.
+- **Feature** - BCC all customer woocommerce emails to site admin
 
 
 ***
