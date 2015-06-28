@@ -1,6 +1,7 @@
 # CHANGELOG
 
 **28 June 2015**
+- **Update** - Only load backbone models / views on product pages
 - **Feature** - Added Credit cart images to checkout page
 - **Feature** - Added Google recaptcha to registration form 
 
