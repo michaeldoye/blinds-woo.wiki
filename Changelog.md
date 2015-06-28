@@ -26,8 +26,8 @@
 
 
 **20 June 2015**
-- **Fix** - Slow calculating of prices on product pages (Uncommitted)
-- **Feature** - Add waybill number to order admin and send in shipped email (Uncommitted)
+- **Fix** - Slow calculating of prices on product pages ~~(Uncommitted)~~
+- **Feature** - Add waybill number to order admin and send in shipped email ~~(Uncommitted)~~
 
 
 ***
