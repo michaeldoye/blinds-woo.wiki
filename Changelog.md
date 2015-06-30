@@ -1,5 +1,11 @@
 # CHANGELOG
 
+**30 June 2015**
+- **Update** - Switch custom order status manager to new woo plugin
+ 
+
+***
+
 **28 June 2015**
 - **Update** - Only load backbone models / views on product pages
 - **Feature** - Added Credit cart images to checkout page
