@@ -3,7 +3,7 @@
 **30 June 2015**
 - **Update** - Switch custom order status manager to new woo plugin
 - **Update** - Switch PDF invoice plugin for more advanced plugin
-- **FEATURE** - Override default woo order status for EFT
+- **Feature** - Override default woo order status for EFT
  
 ***
 
