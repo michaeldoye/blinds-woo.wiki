@@ -1,5 +1,10 @@
 # CHANGELOG
 
+**02 July 2015**
+- **Update** - Applied patch for emails provided by Woo-themes
+ 
+***
+
 **30 June 2015**
 - **Update** - Switch custom order status manager to new woo plugin
 - **Update** - Switch PDF invoice plugin for more advanced plugin
